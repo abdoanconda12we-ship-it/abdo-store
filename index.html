@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر عبدو لبيع حسابات ببجي</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+header{
+    background:#111;
+    padding:20px;
+    text-align:center;
+    border-bottom:2px solid gold;
+}
+
+header h1{
+    color:gold;
+    font-size:32px;
+}
+
+.language-btn{
+    margin-top:10px;
+    background:gold;
+    color:black;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#111;
+    border:1px solid gold;
+    width:300px;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.price{
+    color:gold;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.contact{
+    text-align:center;
+    padding:40px;
+}
+
+.contact a{
+    text-decoration:none;
+    background:gold;
+    color:black;
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid gold;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 id="title">متجر عبدو لبيع حسابات ببجي</h1>
+    <button class="language-btn" onclick="changeLang()">English</button>
+</header>
+
+<section class="hero">
+    <h2 id="welcome">أفضل الحسابات بأسعار مميزة</h2>
+    <p id="desc">اختر الحساب المناسب لك وتواصل معنا مباشرة</p>
+</section>
+
+<section class="products">
+
+<div class="card">
+    <img src="https://via.placeholder.com/300x200" alt="">
+    <div class="card-content">
+        <h3 id="acc1">حساب ببجي أسطوري</h3>
+        <p>100+ سكن - لفل عالي</p>
+        <div class="price">1500 EGP</div>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/300x200" alt="">
+    <div class="card-content">
+        <h3 id="acc2">حساب نادر</h3>
+        <p>سكنات مميزة جداً</p>
+        <div class="price">2500 EGP</div>
+    </div>
+</div>
+
+</section>
+
+<section class="contact">
+    <a href="https://wa.me/201000000000">
+        تواصل عبر واتساب
+    </a>
+</section>
+
+<footer>
+    © 2026 متجر عبدو
+</footer>
+
+<script>
+
+let arabic = true;
+
+function changeLang(){
+
+if(arabic){
+
+document.documentElement.lang="en";
+
+document.getElementById("title").innerText =
+"Abdo PUBG Accounts Store";
+
+document.getElementById("welcome").innerText =
+"Best PUBG Accounts";
+
+document.getElementById("desc").innerText =
+"Choose your account and contact us directly";
+
+document.querySelector(".language-btn").innerText =
+"العربية";
+
+arabic = false;
+
+}else{
+
+document.documentElement.lang="ar";
+
+document.getElementById("title").innerText =
+"متجر عبدو لبيع حسابات ببجي";
+
+document.getElementById("welcome").innerText =
+"أفضل الحسابات بأسعار مميزة";
+
+document.getElementById("desc").innerText =
+"اختر الحساب المناسب لك وتواصل معنا مباشرة";
+
+document.querySelector(".language-btn").innerText =
+"English";
+
+arabic = true;
+
+}
+
+}
+</script>
+
+</body>
+  </html>
